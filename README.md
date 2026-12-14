@@ -1,5 +1,5 @@
 
-# SOIL ORGANIC CARBON MAPPING AND PREDICTION IN LAGOS STATE, NIGERIA, USING MULTIPLE LINEAR REGRESSION AND GOOGLE EARTH ENGINE
+# SOIL ORGANIC CARBON MAPPING AND PREDICTION OF LAGOS STATE, NIGERIA, USING MULTIPLE LINEAR REGRESSION AND GOOGLE EARTH ENGINE
 
 **Author:** Adeyemo Toheeb Omotoyosi  
 **Study Area:** Lagos State, Nigeria  
@@ -111,8 +111,7 @@ The environmental mapping component presents four spatial datasets:
 
 These maps provide supporting spatial information for the environmental assessment undertaken in the project.
 
-<img width="1587" height="2245" alt="MLR 2" src="https://github.com/user-attachments/assets/7395176c-7463-4194-9d91-3d0dcad13452" />
-
+<img width="2245" height="1587" alt="MLR" src="https://github.com/user-attachments/assets/a236ebd5-f4be-417b-a9ad-b177e5d00d44" />
 
 *Figure 1. Spatial distribution of DEM, SAVI, BSI and mean annual rainfall across Lagos State, Nigeria.*
 
@@ -124,7 +123,7 @@ The project produced two principal SOC outputs:
 
 **Observed SOC Map:** Represents the spatial distribution of the observed Soil Organic Carbon information.
 
-<img width="2245" height="1587" alt="MLR" src="https://github.com/user-attachments/assets/a236ebd5-f4be-417b-a9ad-b177e5d00d44" />
+<img width="1587" height="2245" alt="MLR 2" src="https://github.com/user-attachments/assets/7395176c-7463-4194-9d91-3d0dcad13452" />
 
 
 *Figure 2. Multiple Linear Regression-predicted and observed Soil Organic Carbon maps of Lagos State, Nigeria.*
