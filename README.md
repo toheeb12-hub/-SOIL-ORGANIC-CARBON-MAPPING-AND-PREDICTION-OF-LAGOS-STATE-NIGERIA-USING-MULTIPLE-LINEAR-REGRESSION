@@ -30,7 +30,7 @@ The project demonstrates the integration of remote sensing, environmental variab
 
 ## 2. DATA SOURCES AND ENVIRONMENTAL VARIABLES
 
-The project incorporated soil-related information and environmental datasets for spatial analysis and SOC prediction.
+The project incorporated soil related information and environmental datasets for spatial analysis and SOC prediction.
 
 | Dataset / Variable | Description |
 |---|---|
