@@ -1,5 +1,5 @@
 
-# SOIL ORGANIC CARBON MAPPING AND PREDICTION OF LAGOS STATE, NIGERIA, USING MULTIPLE LINEAR REGRESSION AND GOOGLE EARTH ENGINE
+# Soil Organic Carbon Mapping and Prediction of Lagos State, Nigeria, Using Multiple Linear Regression
 
 **Author:** Adeyemo Toheeb Omotoyosi  
 **Study Area:** Lagos State, Nigeria  
